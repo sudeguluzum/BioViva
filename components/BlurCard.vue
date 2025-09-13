@@ -16,8 +16,8 @@
         :text="i.text"
         :src="i.img"
       >
-        <div class="text-white text-sm py-4">
-          <p>{{ i.text }}</p>
+        <div class="text-black dark:text-white text-sm py-4">
+          <p>{{ $t(i.text) }}</p>
           <div class="flex items-center gap-1 py-5">
             <NuxtImg :src="i.img" class="w-8 h-8 rounded-full object-cover" />
             <h2>Dr. {{ i.doctor }}</h2>
@@ -26,11 +26,11 @@
             <button
               class="bg-white rounded-full text-black px-2 py-1 font-medium"
             >
-              Consultation
+              {{ $t("btn") }}
             </button>
             <Icon
               name="fluent-mdl2:drill-down-solid"
-              class="-rotate-45 text-2xl"
+              class="-rotate-45 text-2xl text-white"
             />
           </div>
         </div> </swiper-slide
@@ -48,22 +48,22 @@ import "swiper/css/pagination";
 const content = [
   {
     img: "doctors/jk2.png",
-    text: "Compottictive Expeets Our skiller doctor produtice your well-being offering personalized core.",
+    text: "content.text1",
     doctor: "Olivia Williams",
   },
   {
     img: "doctors/dc2.png",
-    text: "Discover cutting-edge technologies shaping the future of medicine. Sustainable Practices. Personalized Care",
+    text: "content.text2",
     doctor: "Sude Gül Üzüm",
   },
   {
     img: "doctors/dc2.png",
-    text: "Personalized Care. Tailored treatments designed to meet your unique health needs.",
+    text: "content.text3",
     doctor: "Ayşe Nur Gülay",
   },
   {
     img: "doctors/jk.png",
-    text: "Connecting scientists worldwide to pioneer breakthroughs. Sustainable Practices",
+    text: "content.text4",
     doctor: "Jeon Jungkook",
   },
 ];

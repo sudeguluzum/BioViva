@@ -6,21 +6,21 @@
         <h1 class="font-semibold dark:text-white">BioViva</h1>
       </NuxtLink>
     </div>
-    <div class="pr-45 hidden md:block">
+    <div class="hidden md:block">
       <NuxtLink
         v-for="i in menu"
         :key="i.to"
-        :to="i.to"
+        :to="localePath(i.to)"
         class="flex items-center gap-1"
         :class="
-          route.path === i.to
+          route.path === localePath(i.to)
             ? 'text-black font-medium dark:text-white'
             : 'text-gray-500'
         "
       >
         <span class="w-4 h-4 flex items-center justify-center">
           <Icon
-            v-if="route.path === i.to"
+            v-if="route.path === localePath(i.to)"
             name="gg:radio-checked"
             class="d-pink w-4 h-4"
           />
@@ -68,18 +68,18 @@
         <NuxtLink
           v-for="i in menu"
           :key="i.to"
-          :to="i.to"
+          :to="localePath(i.to)"
           @click="menuIsOpen = false"
           class="flex items-center justify-center gap-1"
           :class="
-            route.path === i.to
+            route.path === localePath(i.to)
               ? 'text-black font-medium dark:text-white'
               : 'text-gray-500 dark:text-gray-300'
           "
         >
           <span class="w-4 h-4 flex items-center justify-center">
             <Icon
-              v-if="route.path === i.to"
+              v-if="route.path === localePath(i.to)"
               name="gg:radio-checked"
               class="d-pink w-4 h-4"
             />
@@ -103,10 +103,10 @@
 const route = useRoute();
 const menuIsOpen = ref(false);
 const selectedMode = ref("light");
-
+const localePath = useLocalePath();
 const menu = [
   { name: "menu.home", to: "/" },
-  { name: "menu.about", to: "/#" },
+  { name: "menu.about", to: "/about" },
   { name: "menu.services", to: "#" },
   { name: "menu.contact", to: "#" },
 ];

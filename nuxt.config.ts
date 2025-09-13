@@ -20,6 +20,6 @@ export default defineNuxtConfig({
     defaultLocale: "en",
 
     langDir: "locales/",
-    strategy: "prefix", // her dil için prefix olacak (/en, /tr)
+    strategy: "prefix",
   },
 });

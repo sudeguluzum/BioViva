@@ -11,9 +11,9 @@
     <p class="line-clamp-4">
       {{ text }}
     </p>
-    <NuxtLink to="#" class="flex justify-end underline underline-offset-5"
-      >read more</NuxtLink
-    >
+    <NuxtLink to="#" class="flex justify-end underline underline-offset-5">{{
+      $t("cards.read")
+    }}</NuxtLink>
     <span class="flex items-center gap-2">
       <NuxtImg :src="img" class="w-12 h-12 rounded-full object-cover" />
       <h3>{{ author }}</h3>

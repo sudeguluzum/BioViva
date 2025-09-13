@@ -24,11 +24,4 @@
 
 <script setup>
 const { locale, setLocale } = useI18n();
-// defineProps({
-//   modelValue: {
-//     type: String,
-//     default: "en",
-//   },
-// });
-// defineEmits(["update:modelValue"]);
 </script>

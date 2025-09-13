@@ -22,10 +22,10 @@
     </div>
 
     <span class="absolute left-2 text-white text-xs" v-show="isDark">
-      Dark
+      {{ $t("dark") }}
     </span>
     <span class="absolute right-2 text-xs text-gray-800" v-show="!isDark">
-      Light
+      {{ $t("light") }}
     </span>
   </button>
 </template>

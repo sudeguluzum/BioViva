@@ -11,25 +11,23 @@
           class="absolute text-4xl text-white cursor-pointer"
         />
       </div>
-      <div class="flex items-center gap-3 my-6 mr-50">
+      <div class="flex items-center gap-3 my-6 md:mr-50">
         <div class="bg-gray-400 relative h-[2px] w-full">
           <div class="absolute h-[2px] bg-gray-700 w-1/2"></div>
         </div>
-        <p class="text-nowrap text-sm">Revolutionizing biomedicine</p>
+        <p class="text-nowrap text-sm">{{ $t("nav.smallText") }}</p>
       </div>
       <div class="text-3xl md:text-5xl border-b pb-6">
-        <h1 class="leading-16">
+        <h1 class="leading-10 md:leading-16">
           Revolutionizing
           <span> <span class="text-pink">Biomedicine:</span> Pioneering</span>
           Health Breakthroughs
         </h1>
       </div>
-      <p class="py-6">
-        Revolutionizing Healthcare: Pionnering <br />
-        Breakthroughs in Biomedicine for a Healthier Future.
-      </p>
-      <CustomBtn label="Make an appointment" to="#" />
-      <div><Accordion /></div>
+
+      <p class="py-6" v-html="$t('nav.text')"></p>
+      <CustomBtn :label="$t('nav.button')" to="#" />
+      <div class="pb-6"><Accordion /></div>
     </div>
     <div
       class="bg-[url(img1.png)] bg-center bg-cover py-20 md:pt-35 flex-center flex-wrap gap-10"
@@ -45,12 +43,10 @@
           class="bg-gradient-to-b from-white/70 to-transparent dark:from-gray-800/70 rounded-4xl p-4 relative max-w-55"
         >
           <h1 class="text-gray-400 dark:text-white font-semibold">
-            Health Revolution: BloViva
+            {{ $t("blurCard.title") }}
           </h1>
-          <p class="text-xs text-white">
-            Discover the future of wellness with BioViva. Where oduunded
-            medicine combines with personolized core to guide you to optimal
-            health.
+          <p class="text-xs dark:text-white">
+            {{ $t("blurCard.text") }}
           </p>
         </div>
       </div>
@@ -109,7 +105,7 @@
             <div
               class="border border-white rounded-3xl bg-white/30 backdrop-blur-sm px-3 py-1"
             >
-              {{ i.title }}
+              {{ $t(i.title) }}
             </div>
             <div
               class="border border-white rounded-full bg-white/30 backdrop-blur-sm w-8 h-8 flex-center"
@@ -143,20 +139,17 @@
     </div>
     <div class="col-span-1 px-5">
       <p class="dark:text-white">
-        Our team combines cutting-edge research with personalized care
-        solutions. We focus on bridging medicine and technology to improve
-        well-being. Every project is designed to empower patients and advance
-        medical knowledge.
+        {{ $t("slider.text") }}
       </p>
       <div class="flex justify-between py-5">
         <div class="flex flex-wrap gap-2 w-7xl">
-          <WhiteBtn title="Bioprinting" />
-          <WhiteBtn title="Nanotheropy" />
-          <WhiteBtn title="Bioinformatics" />
-          <WhiteBtn title="Cryonics" />
+          <WhiteBtn :title="$t('slider.whitebtn1')" />
+          <WhiteBtn :title="$t('slider.whitebtn2')" />
+          <WhiteBtn :title="$t('slider.whitebtn3')" />
+          <WhiteBtn :title="$t('slider.whitebtn4')" />
         </div>
         <div class="w-4xl">
-          <CustomBtn label="Contact Us" to="#" />
+          <CustomBtn :label="$t('slider.custombtn')" to="#" />
         </div>
       </div>
     </div>
@@ -176,18 +169,14 @@
         class="text-start"
       />
       <p class="py-3">
-        BioViva is an innovative platform that combines the power of
-        biotechnology and artificial intelligence to push the boundaries of
-        modern medicine. From bioprinting to nanotherapy, bioinformatics, and
-        cryonics, we aim to pioneer solutions that shape the future of human
-        health.
+        {{ $t("label2.text") }}
       </p>
       <div class="flex flex-wrap gap-3 dark:text-black">
-        <WhiteBtn title="Advancements" />
-        <WhiteBtn title="Empowerment" />
-        <WhiteBtn title="Revolutionary" />
-        <WhiteBtn title="Breakthroughs" />
-        <WhiteBtn title="Wellness" />
+        <WhiteBtn :title="$t('label2.whitebtn1')" />
+        <WhiteBtn :title="$t('label2.whitebtn2')" />
+        <WhiteBtn :title="$t('label2.whitebtn3')" />
+        <WhiteBtn :title="$t('label2.whitebtn4')" />
+        <WhiteBtn :title="$t('label2.whitebtn5')" />
       </div>
     </div>
     <div class="flex flex-row justify-center items-end md:justify-end gap-1">
@@ -206,7 +195,7 @@
       <NuxtLink
         class="absolute bottom-0 right-0 flex-center bg-white gap-2 px-5 py-2 rounded-tl-full font-medium text-black"
       >
-        FAQ
+        {{ $t("label3.faq") }}
         <button
           class="bg-white border border-black rounded-full p-1 flex-center hover:scale-102"
         >
@@ -228,13 +217,8 @@
         ]"
         class="text-start"
       />
-      <p class="py-3">
-        From bioprinting and nanotherapy to advanced bioinformatics and
-        cryonics, our mission is to pioneer ideas that not only push scientific
-        boundaries but also create meaningful impact on human health and
-        longevity.
-      </p>
-      <CustomBtn label="Read more" class="flex justify-end pr-10" />
+      <p class="py-3">{{ $t("label3.text") }}</p>
+      <CustomBtn :label="$t('label3.btn')" class="flex justify-end pr-10" />
     </div>
   </div>
   <div
@@ -242,13 +226,9 @@
   >
     <div class="col-span-1 flex flex-col justify-center gap-6">
       <p>
-        BioViva is an innovative platform that combines the power of
-        biotechnology and artificial intelligence to push the boundaries of
-        modern medicine. From bioprinting to nanotherapy, bioinformatics, and
-        cryonics, we aim to pioneer solutions that shape the future of human
-        health.
+        {{ $t("label4.text") }}
       </p>
-      <CustomBtn label="Make an appointment" />
+      <CustomBtn :label="$t('label4.btn')" />
     </div>
 
     <div
@@ -271,7 +251,7 @@
       { type: 'text', content: ' achievements and ' },
       { type: 'pink', content: 'transformation ' },
     ]"
-    sub-text="Changing lives and shaping the future: Inspiring <br> excellence in biomedicine"
+    :sub-text="$t('label5.subtitle')"
   />
   <div
     class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10 p-5 md:p-25 dark:bg-gray-700 dark:text-white"
@@ -279,9 +259,9 @@
     <Comment
       v-for="(i, j) in cards"
       :key="j"
-      :title="i.title"
+      :title="$t(i.title)"
       :img="i.img"
-      :text="i.text"
+      :text="$t(i.text)"
       :author="i.author"
     />
   </div>
@@ -294,15 +274,16 @@ import { Pagination, Autoplay, Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
+import BlurCard from "~/components/BlurCard.vue";
 const modules = [Navigation, Autoplay, Pagination];
 
 const { cards } = mockData();
 const slider = [
-  { img: "img7.png", title: "Consultations" },
-  { img: "img4.png", title: "Diognostics" },
-  { img: "img5.png", title: "Therapies" },
-  { img: "img2.png", title: "Consultations" },
-  { img: "img1.png", title: "Consultations" },
+  { img: "img7.png", title: "slider.t1" },
+  { img: "img4.png", title: "slider.t2" },
+  { img: "img5.png", title: "slider.t3" },
+  { img: "img2.png", title: "slider.t4" },
+  { img: "img1.png", title: "slider.t5" },
 ];
 </script>
 <style>

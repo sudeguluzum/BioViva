@@ -2645,7 +2645,85 @@ const en = {
     "services": "Services",
     "contact": "Contact"
   },
-  "login": "Login"
+  "login": "Login",
+  "light": "Light",
+  "dark": "Dark",
+  "nav": {
+    "smallText": "Revolutionizing biomedicine",
+    "text": "Revolutionizing Healthcare: Pioneering  Breakthroughs in Biomedicine for a Healthier Future.",
+    "button": "Make an appointment"
+  },
+  "list": {
+    "research": "Research",
+    "consultation": "Consultation",
+    "dionostics": "Dionostics",
+    "theropies": "Theropies"
+  },
+  "content": {
+    "text1": "Competitive Experts Our skilled doctor productive your well-being offering personalized core.",
+    "text2": "Discover cutting-edge technologies shaping the future of medicine. Sustainable Practices. Personalized Care.",
+    "text3": "Personalized Care. Tailored treatments designed to meet your unique health needs.",
+    "text4": "Connecting scientists worldwide to pioneer breakthroughs. Sustainable Practices"
+  },
+  "btn": "Consultation",
+  "blurCard": {
+    "title": "Health Revolution: BioViva",
+    "text": "Discover the future of wellness with BioViva. Where oduunded medicine combines with personolized core to guide you to optimal health."
+  },
+  "slider": {
+    "t1": "Consultations",
+    "t2": "Diagnostics",
+    "t3": "Therapies",
+    "t4": "Consultations",
+    "t5": "Consultations",
+    "text": "Our team combines cutting-edge research with personalized care solutions.We focus on bridging medicine and technology to improve well- being.Every project is designed to empower patients and advance medical knowledge.",
+    "custombtn": "Contact Us",
+    "whitebtn1": "Bioprinting",
+    "whitebtn2": "Nanotherapy",
+    "whitebtn3": "Bioprinting",
+    "whitebtn4": "Cryonics"
+  },
+  "label2": {
+    "text": "BioViva is an innovative platform that combines the power of biotechnology and artificial intelligence to push the boundaries of modern medicine. From bioprinting to nanotherapy, bioinformatics, and cryonics, we aim to pioneer solutions that shape the future of human health.",
+    "whitebtn1": "Advancements",
+    "whitebtn2": "Empowerment",
+    "whitebtn3": "Revolutionary",
+    "whitebtn4": "Breakthroughs",
+    "whitebtn5": "Wellness"
+  },
+  "label3": {
+    "text": "From bioprinting and nanotherapy to advanced bioinformatics and cryonics, our mission is to pioneer ideas that not only push scientific boundaries but also create meaningful impact on human health and longevity.",
+    "btn": "Read more",
+    "faq": "FAQ"
+  },
+  "label4": {
+    "text": "BioViva is an innovative platform that combines the power of biotechnology and artificial intelligence to push the boundaries of modern medicine. From bioprinting to nanotherapy, bioinformatics, and cryonics, we aim to pioneer solutions that shape the future of human health.",
+    "btn": "Make an appointment"
+  },
+  "label5": {
+    "title": "",
+    "subtitle": "Changing lives and shaping the future: Inspiring excellence in biomedicine"
+  },
+  "cards": {
+    "theropy": {
+      "title": "Theropy",
+      "text": "BioViva is driving the next generation of medical breakthroughs that have the potential to change the world."
+    },
+    "therapy": {
+      "title": "Therapy",
+      "text": "BioViva is driving the next generation of medical breakthroughs that have the potential to change the world"
+    },
+    "bioinformatics": {
+      "title": "Bioinformatics",
+      "text": "Innovating beyond the limits of health and science. We believe in a future where medical innovation empowers individuals to live healthier, longer, and more fulfilling lives."
+    },
+    "consulting": {
+      "title": "Consulting",
+      "text": "By leveraging advanced scientific methods and pioneering technologies, BioViva is creating solutions that transform the way we approach wellness and longevity."
+    },
+    "read": "read more"
+  },
+  "footer": "Created by SG\xDC"
 };
 
 const en$1 = /*#__PURE__*/Object.freeze({
@@ -2660,7 +2738,86 @@ const tr = {
     "services": "Hizmetler",
     "contact": "\u0130leti\u015Fim"
   },
-  "login": "Giri\u015F Yap"
+  "login": "Giri\u015F Yap",
+  "light": "A\xE7\u0131k",
+  "dark": "Koyu",
+  "nav": {
+    "smallText": "Biyomedisinde Devrim",
+    "text": "Sa\u011Fl\u0131kta devrim: \xD6nc\xFC Biyomedisinde yenilikler ile daha sa\u011Fl\u0131kl\u0131 bir gelecek.",
+    "button": "Randevu Al"
+  },
+  "list": {
+    "research": "Ara\u015Ft\u0131rma",
+    "consultation": "Dan\u0131\u015Fma",
+    "dionostics": "Te\u015Fhis",
+    "theropies": "Terapiler"
+  },
+  "content": {
+    "text1": "Rekabet\xE7i Uzmanlar\u0131m\u0131z, ki\u015Fiselle\u015Ftirilmi\u015F temel hizmetler sunarak \xFCretkenli\u011Finizi art\u0131ran yetenekli doktorlar\u0131m\u0131z.",
+    "text2": "T\u0131bb\u0131n gelece\u011Fini \u015Fekillendiren son teknolojileri ke\u015Ffedin. S\xFCrd\xFCr\xFClebilir Uygulamalar. Ki\u015Fiselle\u015Ftirilmi\u015F Bak\u0131m",
+    "text3": "Ki\u015Fiye \xD6zel Bak\u0131m. Benzersiz sa\u011Fl\u0131k ihtiya\xE7lar\u0131n\u0131z\u0131 kar\u015F\u0131lamak \xFCzere tasarlanm\u0131\u015F, ki\u015Fiye \xF6zel tedaviler.",
+    "text4": "D\xFCnya \xE7ap\u0131ndaki bilim insanlar\u0131n\u0131 \xF6nc\xFC at\u0131l\u0131mlara ba\u011Fl\u0131yoruz. S\xFCrd\xFCr\xFClebilir Uygulamalar."
+  },
+  "btn": "Dan\u0131\u015F",
+  "blurCard": {
+    "title": "Sa\u011Fl\u0131k Devrimi: BioViva",
+    "text": "BioViva ile sa\u011Fl\u0131kl\u0131 ya\u015Fam\u0131n gelece\u011Fini ke\u015Ffedin. Bile\u015Fik t\u0131p, ki\u015Fiselle\u015Ftirilmi\u015F \xF6zle birle\u015Ferek sizi en iyi sa\u011Fl\u0131\u011Fa y\xF6nlendirir."
+  },
+  "slider": {
+    "t1": "Dan\u0131\u015Fmanl\u0131klar",
+    "t2": "Tan\u0131",
+    "t3": "Terapiler",
+    "t4": "Dan\u0131\u015Fmanl\u0131klar",
+    "t5": "Dan\u0131\u015Fmanl\u0131klar",
+    "text": "Ekibimiz, son teknoloji ara\u015Ft\u0131rmalar\u0131 ki\u015Fiselle\u015Ftirilmi\u015F bak\u0131m \xE7\xF6z\xFCmleriyle birle\u015Ftiriyor. Refah\u0131 iyile\u015Ftirmek i\xE7in t\u0131p ve teknolojiyi birle\u015Ftirmeye odaklan\u0131yoruz. Her proje, hastalar\u0131 g\xFC\xE7lendirmek ve t\u0131bbi bilgiyi ilerletmek i\xE7in tasarlanm\u0131\u015Ft\u0131r.",
+    "custombtn": "Bize Ula\u015F\u0131n",
+    "whitebtn1": "Biyobask\u0131",
+    "whitebtn2": "Nanoterapi",
+    "whitebtn3": "Biyoenformatik",
+    "whitebtn4": "Kriyonik"
+  },
+  "label2": {
+    "text": "BioViva, modern t\u0131bb\u0131n s\u0131n\u0131rlar\u0131n\u0131 zorlamak i\xE7in biyoteknoloji ve yapay zek\xE2n\u0131n g\xFCc\xFCn\xFC bir araya getiren yenilik\xE7i bir platformdur. Biyobask\u0131dan nanoterapiye, biyoinformati\u011Fe ve kriyoni\u011Fe kadar, insan sa\u011Fl\u0131\u011F\u0131n\u0131n gelece\u011Fini \u015Fekillendiren \xE7\xF6z\xFCmlere \xF6nc\xFCl\xFCk etmeyi hedefliyoruz.",
+    "whitebtn1": "\u0130lerlemeler",
+    "whitebtn2": "G\xFC\xE7lendirme",
+    "whitebtn3": "Devrimci",
+    "whitebtn4": "\xC7\u0131\u011F\u0131r a\xE7an geli\u015Fmeler",
+    "whitebtn5": "Sa\u011Fl\u0131k"
+  },
+  "label3": {
+    "text": "Biyoyazd\u0131rmadan nanoterapiye, ileri biyoenformati\u011Fe ve kriyoni\u011Fe kadar misyonumuz, yaln\u0131zca bilimsel s\u0131n\u0131rlar\u0131 zorlayan de\u011Fil, ayn\u0131 zamanda insan sa\u011Fl\u0131\u011F\u0131 ve uzun \xF6m\xFCrl\xFCl\xFC\u011F\xFC \xFCzerinde anlaml\u0131 etki yaratan fikirlere \xF6nc\xFCl\xFCk etmektir.",
+    "btn": "Devam\u0131n\u0131 oku",
+    "faq": "SSS"
+  },
+  "label4": {
+    "text": "BioViva, modern t\u0131bb\u0131n s\u0131n\u0131rlar\u0131n\u0131 zorlamak i\xE7in biyoteknoloji ve yapay zekan\u0131n g\xFCc\xFCn\xFC bir araya getiren yenilik\xE7i bir platformdur. Biyobask\u0131dan nanoterapiye, biyoinformati\u011Fe ve kriyoni\u011Fe kadar, insan sa\u011Fl\u0131\u011F\u0131n\u0131n gelece\u011Fini \u015Fekillendiren \xE7\xF6z\xFCmlere \xF6nc\xFCl\xFCk etmeyi hedefliyoruz.",
+    "btn": "Randevu al\u0131n"
+  },
+  "label5": {
+    "title": "",
+    "subtitle": "Hayatlar\u0131 de\u011Fi\u015Ftirmek ve gelece\u011Fi \u015Fekillendirmek: Biyomedikalde m\xFCkemmelli\u011Fe ilham vermek"
+  },
+  "cards": {
+    "theropy": {
+      "title": "Theropy",
+      "text": "BioViva, d\xFCnyay\u0131 de\u011Fi\u015Ftirme potansiyeline sahip yeni nesil t\u0131bbi at\u0131l\u0131mlara \xF6nc\xFCl\xFCk ediyor.",
+      "author": "Pedri"
+    },
+    "therapy": {
+      "title": "Therapy",
+      "text": "BioViva, d\xFCnyay\u0131 de\u011Fi\u015Ftirme potansiyeline sahip yeni nesil t\u0131bbi at\u0131l\u0131mlara \xF6nc\xFCl\xFCk ediyor."
+    },
+    "bioinformatics": {
+      "title": "Bioinformatics",
+      "text": "Sa\u011Fl\u0131k ve bilimin s\u0131n\u0131rlar\u0131n\u0131n \xF6tesinde yenilikler yap\u0131yoruz. T\u0131bbi inovasyonun bireylere daha sa\u011Fl\u0131kl\u0131, daha uzun ve daha tatmin edici bir ya\u015Fam s\xFCrme g\xFCc\xFC verdi\u011Fi bir gelece\u011Fe inan\u0131yoruz."
+    },
+    "consulting": {
+      "title": "Consulting",
+      "text": "BioViva, ileri bilimsel y\xF6ntemler ve \xF6nc\xFC teknolojilerden yararlanarak sa\u011Fl\u0131kl\u0131 ya\u015Fam ve uzun \xF6m\xFCrl\xFCl\xFC\u011Fe yakla\u015F\u0131m\u0131m\u0131z\u0131 d\xF6n\xFC\u015Ft\xFCren \xE7\xF6z\xFCmler yarat\u0131yor."
+    },
+    "read": "devam\u0131n\u0131 oku"
+  },
+  "footer": "SG\xDC taraf\u0131ndan olu\u015Fturuldu"
 };
 
 const tr$1 = /*#__PURE__*/Object.freeze({

@@ -11,7 +11,7 @@
         class="[writing-mode:vertical-lr] flex-center md:gap-5 p-1 md:p-3"
       >
         <Icon name="ph:arrow-up-light" class="text-3xl" />
-        <h2>{{ i.title }}</h2>
+        <h2>{{ $t(i.title) }}</h2>
       </div>
 
       <div v-show="isOpen === j" class="w-40 h-40 md:w-60 md:h-60 relative">
@@ -20,7 +20,7 @@
           <div
             class="border border-white rounded-3xl bg-white/30 backdrop-blur-sm px-3 py-1"
           >
-            {{ i.title }}
+            {{ $t(i.title) }}
           </div>
           <NuxtLink
             to="#"
@@ -36,10 +36,10 @@
 
 <script setup>
 const list = [
-  { title: "Research", img: "img6.png" },
-  { title: "Consultation", img: "img7.png" },
-  { title: "Dionostics", img: "img2.png" },
-  { title: "Theropies", img: "img3.png" },
+  { title: "list.research", img: "img6.png" },
+  { title: "list.consultation", img: "img7.png" },
+  { title: "list.dionostics", img: "img2.png" },
+  { title: "list.theropies", img: "img3.png" },
 ];
 const isOpen = ref(0);
 const toggle = (index) => {
